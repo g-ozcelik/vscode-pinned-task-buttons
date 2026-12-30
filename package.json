@@ -3,7 +3,7 @@
   "displayName": "%displayName%",
   "description": "%description%",
   "version": "0.1.0",
-  "publisher": "taskbuttons",
+  "publisher": "gozcelik",
   "license": "MIT",
   "private": false,
   "engines": {
@@ -28,12 +28,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/taskbuttons/pinned-task-buttons.git"
+    "url": "https://github.com/g-ozcelik/vscode-pinned-task-buttons.git"
   },
   "bugs": {
-    "url": "https://github.com/taskbuttons/pinned-task-buttons/issues"
+    "url": "https://github.com/g-ozcelik/vscode-pinned-task-buttons/issues"
   },
-  "homepage": "https://github.com/taskbuttons/pinned-task-buttons#readme",
+  "homepage": "https://github.com/g-ozcelik/vscode-pinned-task-buttons#readme",
   "activationEvents": [
     "onStartupFinished"
   ],

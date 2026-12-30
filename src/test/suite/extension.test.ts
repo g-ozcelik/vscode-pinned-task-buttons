@@ -6,7 +6,7 @@ suite("Pinned Task Buttons", () => {
   let api: PinnedTaskButtonsApi;
 
   suiteSetup(async () => {
-    const extension = vscode.extensions.getExtension("taskbuttons.pinned-task-buttons");
+    const extension = vscode.extensions.getExtension("gozcelik.pinned-task-buttons");
     assert.ok(extension, "Extension should be installed in the test host.");
     api = (await extension.activate()) as PinnedTaskButtonsApi;
     await api.unpinAll();

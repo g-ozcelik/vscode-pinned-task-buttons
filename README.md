@@ -69,12 +69,10 @@ Install the generated `.vsix` with **Extensions: Install from VSIX...**.
 
 ## Marketplace notes
 
-This repository is prepared for a later free release:
-
-- Visual Studio Code installs from the Visual Studio Marketplace.
+- Visual Studio Code installs from the Visual Studio Marketplace as `gozcelik.pinned-task-buttons`.
 - Cursor installs from Open VSX.
 
-Publishing accounts and tokens are out of scope for the current development step. The `publisher` value `taskbuttons` is a development placeholder and should be replaced with the final publisher ID before release.
+The Marketplace publisher ID is `gozcelik`.
 
 ## License
 
