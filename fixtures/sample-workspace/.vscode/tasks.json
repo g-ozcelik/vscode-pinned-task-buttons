@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "hello-task",
+      "type": "shell",
+      "command": "echo hello-from-pinned-task-buttons",
+      "problemMatcher": []
+    },
+    {
+      "label": "second-task",
+      "type": "shell",
+      "command": "echo second-from-pinned-task-buttons",
+      "problemMatcher": []
+    }
+  ]
+}

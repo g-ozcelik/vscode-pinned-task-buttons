@@ -1,0 +1,253 @@
+{
+  "name": "pinned-task-buttons",
+  "displayName": "%displayName%",
+  "description": "%description%",
+  "version": "0.1.0",
+  "publisher": "taskbuttons",
+  "license": "MIT",
+  "private": false,
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "tasks",
+    "task",
+    "run task",
+    "pinned tasks",
+    "status bar",
+    "toolbar",
+    "shortcuts"
+  ],
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#1e1e1e",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/taskbuttons/pinned-task-buttons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/taskbuttons/pinned-task-buttons/issues"
+  },
+  "homepage": "https://github.com/taskbuttons/pinned-task-buttons#readme",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "l10n": "./l10n",
+  "contributes": {
+    "commands": [
+      {
+        "command": "pinnedTaskButtons.pinTasks",
+        "title": "%command.pinTasks%",
+        "category": "Pinned Task Buttons"
+      },
+      {
+        "command": "pinnedTaskButtons.managePinnedTasks",
+        "title": "%command.managePinnedTasks%",
+        "category": "Pinned Task Buttons"
+      },
+      {
+        "command": "pinnedTaskButtons.openManager",
+        "title": "%command.openManager%",
+        "category": "Pinned Task Buttons"
+      },
+      {
+        "command": "pinnedTaskButtons.toggleCollapsed",
+        "title": "%command.toggleCollapsed%",
+        "category": "Pinned Task Buttons"
+      },
+      {
+        "command": "pinnedTaskButtons.unpinAll",
+        "title": "%command.unpinAll%",
+        "category": "Pinned Task Buttons"
+      },
+      {
+        "command": "pinnedTaskButtons.runPinned",
+        "title": "%command.runPinned%",
+        "category": "Pinned Task Buttons"
+      },
+      {
+        "command": "pinnedTaskButtons.runSlot1",
+        "title": "%command.runSlot1%",
+        "category": "Pinned Task Buttons",
+        "icon": "$(play)"
+      },
+      {
+        "command": "pinnedTaskButtons.runSlot2",
+        "title": "%command.runSlot2%",
+        "category": "Pinned Task Buttons",
+        "icon": "$(play)"
+      },
+      {
+        "command": "pinnedTaskButtons.runSlot3",
+        "title": "%command.runSlot3%",
+        "category": "Pinned Task Buttons",
+        "icon": "$(play)"
+      },
+      {
+        "command": "pinnedTaskButtons.runSlot4",
+        "title": "%command.runSlot4%",
+        "category": "Pinned Task Buttons",
+        "icon": "$(play)"
+      },
+      {
+        "command": "pinnedTaskButtons.runSlot5",
+        "title": "%command.runSlot5%",
+        "category": "Pinned Task Buttons",
+        "icon": "$(play)"
+      },
+      {
+        "command": "pinnedTaskButtons.runSlot6",
+        "title": "%command.runSlot6%",
+        "category": "Pinned Task Buttons",
+        "icon": "$(play)"
+      },
+      {
+        "command": "pinnedTaskButtons.runSlot7",
+        "title": "%command.runSlot7%",
+        "category": "Pinned Task Buttons",
+        "icon": "$(play)"
+      },
+      {
+        "command": "pinnedTaskButtons.runSlot8",
+        "title": "%command.runSlot8%",
+        "category": "Pinned Task Buttons",
+        "icon": "$(play)"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "pinnedTaskButtons.runPinned",
+          "when": "false"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot1",
+          "when": "false"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot2",
+          "when": "false"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot3",
+          "when": "false"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot4",
+          "when": "false"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot5",
+          "when": "false"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot6",
+          "when": "false"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot7",
+          "when": "false"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot8",
+          "when": "false"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "pinnedTaskButtons.runSlot1",
+          "when": "pinnedTaskButtons.showEditorTitle && pinnedTaskButtons.slot1Visible",
+          "group": "navigation@1"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot2",
+          "when": "pinnedTaskButtons.showEditorTitle && pinnedTaskButtons.slot2Visible",
+          "group": "navigation@2"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot3",
+          "when": "pinnedTaskButtons.showEditorTitle && pinnedTaskButtons.slot3Visible",
+          "group": "navigation@3"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot4",
+          "when": "pinnedTaskButtons.showEditorTitle && pinnedTaskButtons.slot4Visible",
+          "group": "navigation@4"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot5",
+          "when": "pinnedTaskButtons.showEditorTitle && pinnedTaskButtons.slot5Visible",
+          "group": "navigation@5"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot6",
+          "when": "pinnedTaskButtons.showEditorTitle && pinnedTaskButtons.slot6Visible",
+          "group": "navigation@6"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot7",
+          "when": "pinnedTaskButtons.showEditorTitle && pinnedTaskButtons.slot7Visible",
+          "group": "navigation@7"
+        },
+        {
+          "command": "pinnedTaskButtons.runSlot8",
+          "when": "pinnedTaskButtons.showEditorTitle && pinnedTaskButtons.slot8Visible",
+          "group": "navigation@8"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "%configuration.title%",
+      "properties": {
+        "pinnedTaskButtons.showInStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "%configuration.showInStatusBar%"
+        },
+        "pinnedTaskButtons.showInEditorTitle": {
+          "type": "boolean",
+          "default": true,
+          "description": "%configuration.showInEditorTitle%"
+        },
+        "pinnedTaskButtons.maxEditorButtons": {
+          "type": "number",
+          "default": 8,
+          "minimum": 1,
+          "maximum": 8,
+          "description": "%configuration.maxEditorButtons%"
+        },
+        "pinnedTaskButtons.statusBarAlignment": {
+          "type": "string",
+          "enum": [
+            "left",
+            "right"
+          ],
+          "default": "left",
+          "description": "%configuration.statusBarAlignment%"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "tsc -p ./ --noEmit",
+    "test": "npm run compile && node ./out/test/runTest.js",
+    "package": "npx --yes @vscode/vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^22.10.2",
+    "@types/vscode": "^1.85.0",
+    "@vscode/test-electron": "^2.4.1",
+    "mocha": "^11.0.1",
+    "typescript": "^5.7.2"
+  }
+}

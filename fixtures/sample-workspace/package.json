@@ -1,0 +1,7 @@
+{
+  "name": "pinned-task-buttons-sample",
+  "private": true,
+  "scripts": {
+    "sample": "echo sample-npm-script"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "displayName": "Pinned Task Buttons",
+  "description": "VS Code görevlerini durum çubuğuna ve editör başlık çubuğuna tek tıkla çalışan butonlar olarak sabitler.",
+  "command.pinTasks": "Görevleri Sabitle",
+  "command.managePinnedTasks": "Sabitlenen Görevleri Yönet",
+  "command.openManager": "Yönetim Panelini Aç",
+  "command.toggleCollapsed": "Sabitlenen Görev Butonlarını Daralt/Genişlet",
+  "command.unpinAll": "Tüm Sabitlenen Görevleri Kaldır",
+  "command.runPinned": "Sabitlenen Görevi Çalıştır",
+  "command.runSlot1": "Sabitlenen görev 1'i çalıştır",
+  "command.runSlot2": "Sabitlenen görev 2'yi çalıştır",
+  "command.runSlot3": "Sabitlenen görev 3'ü çalıştır",
+  "command.runSlot4": "Sabitlenen görev 4'ü çalıştır",
+  "command.runSlot5": "Sabitlenen görev 5'i çalıştır",
+  "command.runSlot6": "Sabitlenen görev 6'yı çalıştır",
+  "command.runSlot7": "Sabitlenen görev 7'yi çalıştır",
+  "command.runSlot8": "Sabitlenen görev 8'i çalıştır",
+  "configuration.title": "Pinned Task Buttons",
+  "configuration.showInStatusBar": "Sabitlenen görev butonlarını durum çubuğunda göster.",
+  "configuration.showInEditorTitle": "Sabitlenen görev butonlarını editör başlık çubuğunda göster.",
+  "configuration.maxEditorButtons": "Editör başlık çubuğundaki en fazla sabitlenen görev butonu sayısı (1-8).",
+  "configuration.statusBarAlignment": "Sabitlenen görev butonlarının durum çubuğu hizası."
+}

@@ -1,0 +1,54 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "npm",
+      "script": "watch",
+      "problemMatcher": "$tsc-watch",
+      "isBackground": true,
+      "presentation": {
+        "reveal": "never"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "type": "npm",
+      "script": "compile",
+      "problemMatcher": "$tsc",
+      "group": "build"
+    },
+    {
+      "label": "hello-task",
+      "type": "shell",
+      "command": "echo hello-task",
+      "problemMatcher": []
+    },
+    {
+      "label": "build-task",
+      "type": "shell",
+      "command": "echo build-task",
+      "problemMatcher": []
+    },
+    {
+      "label": "test-task",
+      "type": "shell",
+      "command": "echo test-task",
+      "problemMatcher": []
+    },
+    {
+      "label": "lint-task",
+      "type": "shell",
+      "command": "echo lint-task",
+      "problemMatcher": []
+    },
+    {
+      "label": "deploy-task",
+      "type": "shell",
+      "command": "echo deploy-task",
+      "problemMatcher": []
+    }
+  ]
+}

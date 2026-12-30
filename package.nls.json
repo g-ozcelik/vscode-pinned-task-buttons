@@ -1,0 +1,23 @@
+{
+  "displayName": "Pinned Task Buttons",
+  "description": "Pin VS Code tasks as one-click buttons on the status bar and editor title bar.",
+  "command.pinTasks": "Pin Tasks",
+  "command.managePinnedTasks": "Manage Pinned Tasks",
+  "command.openManager": "Open Manager",
+  "command.toggleCollapsed": "Toggle Pinned Task Buttons",
+  "command.unpinAll": "Unpin All Tasks",
+  "command.runPinned": "Run Pinned Task",
+  "command.runSlot1": "Run pinned task 1",
+  "command.runSlot2": "Run pinned task 2",
+  "command.runSlot3": "Run pinned task 3",
+  "command.runSlot4": "Run pinned task 4",
+  "command.runSlot5": "Run pinned task 5",
+  "command.runSlot6": "Run pinned task 6",
+  "command.runSlot7": "Run pinned task 7",
+  "command.runSlot8": "Run pinned task 8",
+  "configuration.title": "Pinned Task Buttons",
+  "configuration.showInStatusBar": "Show pinned task buttons on the status bar.",
+  "configuration.showInEditorTitle": "Show pinned task buttons on the editor title bar.",
+  "configuration.maxEditorButtons": "Maximum number of pinned task buttons on the editor title bar (1-8).",
+  "configuration.statusBarAlignment": "Status bar alignment for pinned task buttons."
+}
